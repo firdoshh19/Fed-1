@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       // let pen={
+          //  colour:'black',
+         //   type:'gel',
+      //  }
+// single single aayega
+
+     //   alert(pen.colour);   
+     //   alert(pen.type);
+
+
+// ek saath aayega
+
+      //  alert(pen.colour+pen.type);
+
+let pen={
+    colour:'black',
+    type:'gel',
+    desc :function(){
+        return('pen colour is ' + this.colour + '<br>'+ 'pen type is '+ this.type);
+    }
+
+   
+}
+ //alert(pen.desc()); br aayega
+ document.write(pen.desc()); // br nhi aayega
+
+
+
+
+
+    </script>
+
+</body>
+</html>
